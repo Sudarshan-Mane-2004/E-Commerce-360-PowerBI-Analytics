@@ -1,0 +1,18 @@
+GeographyKey,City,State,Region,Country
+1,Mumbai,Maharashtra,West,India
+2,Pune,Maharashtra,West,India
+3,Ahmedabad,Gujarat,West,India
+4,Delhi,Delhi,North,India
+5,Jaipur,Rajasthan,North,India
+6,Lucknow,Uttar Pradesh,North,India
+7,Chandigarh,Chandigarh,North,India
+8,Bengaluru,Karnataka,South,India
+9,Chennai,Tamil Nadu,South,India
+10,Hyderabad,Telangana,South,India
+11,Kochi,Kerala,South,India
+12,Kolkata,West Bengal,East,India
+13,Patna,Bihar,East,India
+14,Bhubaneswar,Odisha,East,India
+15,Indore,Madhya Pradesh,Central,India
+16,Nagpur,Maharashtra,Central,India
+17,Guwahati,Assam,North East,India

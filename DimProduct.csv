@@ -1,0 +1,321 @@
+ProductKey,ProductName,CategoryKey,Category,ListPrice,UnitCost
+1,Electronics Item 01,1,Electronics,4817.0,3649.28
+2,Electronics Item 02,1,Electronics,8845.0,6510.68
+3,Electronics Item 03,1,Electronics,18922.0,15227.81
+4,Electronics Item 04,1,Electronics,27711.0,20499.8
+5,Electronics Item 05,1,Electronics,7662.0,6190.44
+6,Electronics Item 06,1,Electronics,17975.0,14875.26
+7,Electronics Item 07,1,Electronics,4455.0,3764.6
+8,Electronics Item 08,1,Electronics,24308.0,18431.29
+9,Electronics Item 09,1,Electronics,19192.0,14258.58
+10,Electronics Item 10,1,Electronics,9419.0,7261.35
+11,Electronics Item 11,1,Electronics,3745.0,3111.65
+12,Electronics Item 12,1,Electronics,17257.0,13526.3
+13,Electronics Item 13,1,Electronics,12808.0,9542.22
+14,Electronics Item 14,1,Electronics,15656.0,12100.95
+15,Electronics Item 15,1,Electronics,12586.0,10142.79
+16,Electronics Item 16,1,Electronics,2733.0,2154.57
+17,Electronics Item 17,1,Electronics,4648.0,3681.56
+18,Electronics Item 18,1,Electronics,29457.0,24010.99
+19,Electronics Item 19,1,Electronics,2959.0,2393.41
+20,Electronics Item 20,1,Electronics,5841.0,4431.14
+21,Electronics Item 21,1,Electronics,12507.0,9286.77
+22,Electronics Item 22,1,Electronics,17054.0,13512.86
+23,Electronics Item 23,1,Electronics,26288.0,21660.25
+24,Electronics Item 24,1,Electronics,2670.0,2227.08
+25,Electronics Item 25,1,Electronics,20170.0,15834.1
+26,Electronics Item 26,1,Electronics,3985.0,3107.75
+27,Electronics Item 27,1,Electronics,3883.0,2928.11
+28,Electronics Item 28,1,Electronics,9078.0,7223.41
+29,Electronics Item 29,1,Electronics,5976.0,4558.51
+30,Electronics Item 30,1,Electronics,7114.0,5936.14
+31,Electronics Item 31,1,Electronics,3516.0,2528.11
+32,Electronics Item 32,1,Electronics,34551.0,26038.97
+33,Electronics Item 33,1,Electronics,5391.0,3871.11
+34,Electronics Item 34,1,Electronics,23740.0,17837.54
+35,Electronics Item 35,1,Electronics,9162.0,7421.81
+36,Electronics Item 36,1,Electronics,3303.0,2400.81
+37,Electronics Item 37,1,Electronics,9334.0,7647.23
+38,Electronics Item 38,1,Electronics,6053.0,4658.04
+39,Electronics Item 39,1,Electronics,4167.0,3054.11
+40,Electronics Item 40,1,Electronics,22392.0,16817.08
+41,Fashion Item 01,2,Fashion,1082.0,522.97
+42,Fashion Item 02,2,Fashion,1535.0,731.96
+43,Fashion Item 03,2,Fashion,486.0,264.5
+44,Fashion Item 04,2,Fashion,440.0,229.56
+45,Fashion Item 05,2,Fashion,855.0,532.13
+46,Fashion Item 06,2,Fashion,508.0,251.34
+47,Fashion Item 07,2,Fashion,592.0,235.36
+48,Fashion Item 08,2,Fashion,1524.0,859.69
+49,Fashion Item 09,2,Fashion,1559.0,1024.94
+50,Fashion Item 10,2,Fashion,3636.0,1909.25
+51,Fashion Item 11,2,Fashion,2425.0,1552.42
+52,Fashion Item 12,2,Fashion,1227.0,641.32
+53,Fashion Item 13,2,Fashion,3466.0,1730.72
+54,Fashion Item 14,2,Fashion,1190.0,698.66
+55,Fashion Item 15,2,Fashion,858.0,441.05
+56,Fashion Item 16,2,Fashion,1099.0,722.9
+57,Fashion Item 17,2,Fashion,2681.0,1088.23
+58,Fashion Item 18,2,Fashion,552.0,278.45
+59,Fashion Item 19,2,Fashion,514.0,241.78
+60,Fashion Item 20,2,Fashion,764.0,362.2
+61,Fashion Item 21,2,Fashion,2133.0,944.13
+62,Fashion Item 22,2,Fashion,513.0,205.3
+63,Fashion Item 23,2,Fashion,680.0,444.19
+64,Fashion Item 24,2,Fashion,1435.0,799.55
+65,Fashion Item 25,2,Fashion,2703.0,1165.6
+66,Fashion Item 26,2,Fashion,830.0,323.34
+67,Fashion Item 27,2,Fashion,782.0,403.25
+68,Fashion Item 28,2,Fashion,721.0,284.38
+69,Fashion Item 29,2,Fashion,584.0,380.22
+70,Fashion Item 30,2,Fashion,1089.0,411.86
+71,Fashion Item 31,2,Fashion,3117.0,1397.67
+72,Fashion Item 32,2,Fashion,3111.0,1265.2
+73,Fashion Item 33,2,Fashion,1321.0,756.95
+74,Fashion Item 34,2,Fashion,2366.0,1120.16
+75,Fashion Item 35,2,Fashion,946.0,602.41
+76,Fashion Item 36,2,Fashion,2233.0,1313.92
+77,Fashion Item 37,2,Fashion,3458.0,2056.13
+78,Fashion Item 38,2,Fashion,531.0,225.48
+79,Fashion Item 39,2,Fashion,569.0,348.44
+80,Fashion Item 40,2,Fashion,1590.0,655.28
+81,Home Item 01,3,Home & Kitchen,585.0,388.0
+82,Home Item 02,3,Home & Kitchen,4221.0,2162.94
+83,Home Item 03,3,Home & Kitchen,1647.0,1154.86
+84,Home Item 04,3,Home & Kitchen,315.0,214.72
+85,Home Item 05,3,Home & Kitchen,470.0,272.36
+86,Home Item 06,3,Home & Kitchen,454.0,280.82
+87,Home Item 07,3,Home & Kitchen,3181.0,1913.39
+88,Home Item 08,3,Home & Kitchen,592.0,325.99
+89,Home Item 09,3,Home & Kitchen,3419.0,1933.48
+90,Home Item 10,3,Home & Kitchen,468.0,330.31
+91,Home Item 11,3,Home & Kitchen,7035.0,4525.98
+92,Home Item 12,3,Home & Kitchen,835.0,519.87
+93,Home Item 13,3,Home & Kitchen,2859.0,1475.58
+94,Home Item 14,3,Home & Kitchen,795.0,415.9
+95,Home Item 15,3,Home & Kitchen,326.0,198.02
+96,Home Item 16,3,Home & Kitchen,2592.0,1839.95
+97,Home Item 17,3,Home & Kitchen,484.0,309.01
+98,Home Item 18,3,Home & Kitchen,8023.0,4798.57
+99,Home Item 19,3,Home & Kitchen,7167.0,3946.19
+100,Home Item 20,3,Home & Kitchen,1471.0,816.51
+101,Home Item 21,3,Home & Kitchen,319.0,226.21
+102,Home Item 22,3,Home & Kitchen,5038.0,2782.62
+103,Home Item 23,3,Home & Kitchen,662.0,405.8
+104,Home Item 24,3,Home & Kitchen,2357.0,1263.72
+105,Home Item 25,3,Home & Kitchen,2333.0,1492.97
+106,Home Item 26,3,Home & Kitchen,1071.0,682.12
+107,Home Item 27,3,Home & Kitchen,2755.0,1477.26
+108,Home Item 28,3,Home & Kitchen,1405.0,951.88
+109,Home Item 29,3,Home & Kitchen,671.0,378.38
+110,Home Item 30,3,Home & Kitchen,4823.0,3424.31
+111,Home Item 31,3,Home & Kitchen,376.0,225.02
+112,Home Item 32,3,Home & Kitchen,493.0,269.17
+113,Home Item 33,3,Home & Kitchen,862.0,604.43
+114,Home Item 34,3,Home & Kitchen,6879.0,4789.56
+115,Home Item 35,3,Home & Kitchen,790.0,552.19
+116,Home Item 36,3,Home & Kitchen,444.0,323.76
+117,Home Item 37,3,Home & Kitchen,362.0,251.29
+118,Home Item 38,3,Home & Kitchen,360.0,215.72
+119,Home Item 39,3,Home & Kitchen,3038.0,1957.24
+120,Home Item 40,3,Home & Kitchen,885.0,547.79
+121,Beauty Item 01,4,Beauty,1759.0,651.62
+122,Beauty Item 02,4,Beauty,170.0,98.49
+123,Beauty Item 03,4,Beauty,292.0,162.99
+124,Beauty Item 04,4,Beauty,748.0,378.58
+125,Beauty Item 05,4,Beauty,172.0,89.34
+126,Beauty Item 06,4,Beauty,655.0,395.8
+127,Beauty Item 07,4,Beauty,1565.0,969.97
+128,Beauty Item 08,4,Beauty,2024.0,1224.68
+129,Beauty Item 09,4,Beauty,1610.0,570.54
+130,Beauty Item 10,4,Beauty,2360.0,910.41
+131,Beauty Item 11,4,Beauty,1344.0,585.37
+132,Beauty Item 12,4,Beauty,1342.0,797.17
+133,Beauty Item 13,4,Beauty,678.0,322.43
+134,Beauty Item 14,4,Beauty,1675.0,823.44
+135,Beauty Item 15,4,Beauty,443.0,193.35
+136,Beauty Item 16,4,Beauty,317.0,187.79
+137,Beauty Item 17,4,Beauty,575.0,290.91
+138,Beauty Item 18,4,Beauty,289.0,150.67
+139,Beauty Item 19,4,Beauty,421.0,224.74
+140,Beauty Item 20,4,Beauty,436.0,184.01
+141,Beauty Item 21,4,Beauty,346.0,117.62
+142,Beauty Item 22,4,Beauty,1976.0,960.25
+143,Beauty Item 23,4,Beauty,378.0,177.26
+144,Beauty Item 24,4,Beauty,1633.0,706.1
+145,Beauty Item 25,4,Beauty,1442.0,677.44
+146,Beauty Item 26,4,Beauty,890.0,486.02
+147,Beauty Item 27,4,Beauty,1186.0,679.4
+148,Beauty Item 28,4,Beauty,1059.0,389.14
+149,Beauty Item 29,4,Beauty,218.0,96.86
+150,Beauty Item 30,4,Beauty,196.0,80.28
+151,Beauty Item 31,4,Beauty,190.0,65.36
+152,Beauty Item 32,4,Beauty,221.0,74.44
+153,Beauty Item 33,4,Beauty,1428.0,643.7
+154,Beauty Item 34,4,Beauty,1356.0,526.03
+155,Beauty Item 35,4,Beauty,2148.0,1196.32
+156,Beauty Item 36,4,Beauty,789.0,478.41
+157,Beauty Item 37,4,Beauty,849.0,494.59
+158,Beauty Item 38,4,Beauty,735.0,336.19
+159,Beauty Item 39,4,Beauty,556.0,262.95
+160,Beauty Item 40,4,Beauty,1287.0,497.6
+161,Sports Item 01,5,Sports,1414.0,874.54
+162,Sports Item 02,5,Sports,5637.0,4070.69
+163,Sports Item 03,5,Sports,434.0,316.41
+164,Sports Item 04,5,Sports,2383.0,1567.01
+165,Sports Item 05,5,Sports,3439.0,2073.77
+166,Sports Item 06,5,Sports,858.0,475.29
+167,Sports Item 07,5,Sports,3313.0,2284.53
+168,Sports Item 08,5,Sports,945.0,642.68
+169,Sports Item 09,5,Sports,493.0,353.03
+170,Sports Item 10,5,Sports,5724.0,3740.13
+171,Sports Item 11,5,Sports,1003.0,592.16
+172,Sports Item 12,5,Sports,1712.0,934.4
+173,Sports Item 13,5,Sports,3504.0,2258.17
+174,Sports Item 14,5,Sports,982.0,525.26
+175,Sports Item 15,5,Sports,2877.0,1560.89
+176,Sports Item 16,5,Sports,436.0,246.03
+177,Sports Item 17,5,Sports,2232.0,1610.76
+178,Sports Item 18,5,Sports,1914.0,1148.02
+179,Sports Item 19,5,Sports,312.0,202.76
+180,Sports Item 20,5,Sports,4039.0,2763.49
+181,Sports Item 21,5,Sports,1272.0,829.93
+182,Sports Item 22,5,Sports,777.0,427.05
+183,Sports Item 23,5,Sports,3515.0,2545.26
+184,Sports Item 24,5,Sports,6935.0,3870.37
+185,Sports Item 25,5,Sports,734.0,416.35
+186,Sports Item 26,5,Sports,419.0,222.99
+187,Sports Item 27,5,Sports,2442.0,1483.69
+188,Sports Item 28,5,Sports,399.0,221.14
+189,Sports Item 29,5,Sports,329.0,228.98
+190,Sports Item 30,5,Sports,471.0,273.28
+191,Sports Item 31,5,Sports,560.0,308.73
+192,Sports Item 32,5,Sports,2371.0,1754.99
+193,Sports Item 33,5,Sports,305.0,224.74
+194,Sports Item 34,5,Sports,2023.0,1162.98
+195,Sports Item 35,5,Sports,636.0,359.04
+196,Sports Item 36,5,Sports,359.0,206.42
+197,Sports Item 37,5,Sports,5576.0,3240.91
+198,Sports Item 38,5,Sports,2705.0,1533.72
+199,Sports Item 39,5,Sports,340.0,239.5
+200,Sports Item 40,5,Sports,445.0,284.36
+201,Books Item 01,6,Books,570.0,385.66
+202,Books Item 02,6,Books,689.0,525.06
+203,Books Item 03,6,Books,559.0,422.19
+204,Books Item 04,6,Books,244.0,161.58
+205,Books Item 05,6,Books,869.0,590.85
+206,Books Item 06,6,Books,165.0,112.05
+207,Books Item 07,6,Books,162.0,102.2
+208,Books Item 08,6,Books,535.0,405.98
+209,Books Item 09,6,Books,177.0,133.98
+210,Books Item 10,6,Books,868.0,614.07
+211,Books Item 11,6,Books,611.0,412.7
+212,Books Item 12,6,Books,418.0,319.3
+213,Books Item 13,6,Books,817.0,601.11
+214,Books Item 14,6,Books,423.0,280.89
+215,Books Item 15,6,Books,480.0,297.93
+216,Books Item 16,6,Books,196.0,136.91
+217,Books Item 17,6,Books,309.0,217.74
+218,Books Item 18,6,Books,186.0,142.45
+219,Books Item 19,6,Books,247.0,181.58
+220,Books Item 20,6,Books,323.0,219.65
+221,Books Item 21,6,Books,468.0,335.03
+222,Books Item 22,6,Books,312.0,234.26
+223,Books Item 23,6,Books,430.0,315.16
+224,Books Item 24,6,Books,160.0,114.35
+225,Books Item 25,6,Books,351.0,263.04
+226,Books Item 26,6,Books,418.0,287.65
+227,Books Item 27,6,Books,528.0,355.54
+228,Books Item 28,6,Books,483.0,354.08
+229,Books Item 29,6,Books,615.0,425.06
+230,Books Item 30,6,Books,325.0,220.13
+231,Books Item 31,6,Books,286.0,199.54
+232,Books Item 32,6,Books,562.0,354.31
+233,Books Item 33,6,Books,781.0,546.19
+234,Books Item 34,6,Books,381.0,246.13
+235,Books Item 35,6,Books,264.0,168.77
+236,Books Item 36,6,Books,364.0,279.97
+237,Books Item 37,6,Books,171.0,109.17
+238,Books Item 38,6,Books,166.0,122.76
+239,Books Item 39,6,Books,273.0,207.17
+240,Books Item 40,6,Books,263.0,172.61
+241,Toys Item 01,7,Toys,208.0,108.47
+242,Toys Item 02,7,Toys,2034.0,1282.76
+243,Toys Item 03,7,Toys,303.0,174.47
+244,Toys Item 04,7,Toys,277.0,175.18
+245,Toys Item 05,7,Toys,2681.0,1289.8
+246,Toys Item 06,7,Toys,1618.0,1044.21
+247,Toys Item 07,7,Toys,1288.0,709.3
+248,Toys Item 08,7,Toys,572.0,323.86
+249,Toys Item 09,7,Toys,206.0,137.98
+250,Toys Item 10,7,Toys,829.0,564.3
+251,Toys Item 11,7,Toys,313.0,162.54
+252,Toys Item 12,7,Toys,2913.0,1708.67
+253,Toys Item 13,7,Toys,1940.0,935.71
+254,Toys Item 14,7,Toys,293.0,179.44
+255,Toys Item 15,7,Toys,579.0,405.76
+256,Toys Item 16,7,Toys,1547.0,952.79
+257,Toys Item 17,7,Toys,713.0,487.58
+258,Toys Item 18,7,Toys,326.0,163.75
+259,Toys Item 19,7,Toys,226.0,150.09
+260,Toys Item 20,7,Toys,441.0,265.64
+261,Toys Item 21,7,Toys,979.0,588.98
+262,Toys Item 22,7,Toys,251.0,166.04
+263,Toys Item 23,7,Toys,1964.0,1113.55
+264,Toys Item 24,7,Toys,1160.0,648.62
+265,Toys Item 25,7,Toys,1579.0,1114.86
+266,Toys Item 26,7,Toys,540.0,318.88
+267,Toys Item 27,7,Toys,500.0,258.66
+268,Toys Item 28,7,Toys,739.0,395.76
+269,Toys Item 29,7,Toys,2009.0,1203.09
+270,Toys Item 30,7,Toys,2348.0,1359.7
+271,Toys Item 31,7,Toys,2000.0,1276.52
+272,Toys Item 32,7,Toys,772.0,457.38
+273,Toys Item 33,7,Toys,266.0,166.08
+274,Toys Item 34,7,Toys,2398.0,1363.5
+275,Toys Item 35,7,Toys,323.0,206.29
+276,Toys Item 36,7,Toys,336.0,239.92
+277,Toys Item 37,7,Toys,2465.0,1509.64
+278,Toys Item 38,7,Toys,460.0,265.13
+279,Toys Item 39,7,Toys,204.0,133.27
+280,Toys Item 40,7,Toys,1342.0,762.12
+281,Grocery Item 01,8,Grocery,861.0,639.44
+282,Grocery Item 02,8,Grocery,254.0,183.48
+283,Grocery Item 03,8,Grocery,712.0,518.49
+284,Grocery Item 04,8,Grocery,823.0,592.06
+285,Grocery Item 05,8,Grocery,652.0,531.75
+286,Grocery Item 06,8,Grocery,471.0,362.02
+287,Grocery Item 07,8,Grocery,305.0,225.03
+288,Grocery Item 08,8,Grocery,837.0,577.71
+289,Grocery Item 09,8,Grocery,161.0,116.94
+290,Grocery Item 10,8,Grocery,491.0,384.01
+291,Grocery Item 11,8,Grocery,108.0,89.22
+292,Grocery Item 12,8,Grocery,525.0,399.78
+293,Grocery Item 13,8,Grocery,869.0,664.82
+294,Grocery Item 14,8,Grocery,853.0,659.14
+295,Grocery Item 15,8,Grocery,546.0,447.6
+296,Grocery Item 16,8,Grocery,307.0,219.97
+297,Grocery Item 17,8,Grocery,750.0,535.16
+298,Grocery Item 18,8,Grocery,87.0,67.71
+299,Grocery Item 19,8,Grocery,90.0,73.46
+300,Grocery Item 20,8,Grocery,410.0,299.01
+301,Grocery Item 21,8,Grocery,520.0,367.83
+302,Grocery Item 22,8,Grocery,479.0,343.29
+303,Grocery Item 23,8,Grocery,90.0,71.84
+304,Grocery Item 24,8,Grocery,360.0,255.03
+305,Grocery Item 25,8,Grocery,81.0,61.39
+306,Grocery Item 26,8,Grocery,412.0,341.03
+307,Grocery Item 27,8,Grocery,211.0,148.34
+308,Grocery Item 28,8,Grocery,406.0,323.9
+309,Grocery Item 29,8,Grocery,630.0,492.59
+310,Grocery Item 30,8,Grocery,631.0,497.83
+311,Grocery Item 31,8,Grocery,334.0,258.8
+312,Grocery Item 32,8,Grocery,156.0,109.88
+313,Grocery Item 33,8,Grocery,126.0,103.29
+314,Grocery Item 34,8,Grocery,183.0,133.34
+315,Grocery Item 35,8,Grocery,565.0,388.82
+316,Grocery Item 36,8,Grocery,164.0,126.81
+317,Grocery Item 37,8,Grocery,111.0,83.16
+318,Grocery Item 38,8,Grocery,895.0,654.31
+319,Grocery Item 39,8,Grocery,338.0,262.12
+320,Grocery Item 40,8,Grocery,733.0,557.41
